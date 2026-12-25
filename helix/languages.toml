@@ -1,0 +1,45 @@
+# Konfigurasi Bahasa & Color Highlight (Color Swatches) untuk Helix
+#
+# Fitur `display-color-swatches = true` di [editor.lsp] pada config.toml akan otomatis menampilkan preview
+# warna (kotak warna ■) di sebelah kode hex/rgb/hsl ketika LSP yang mendukung
+# `textDocument/documentColor` aktif.
+#
+# 1. Untuk CSS/SCSS/HTML/Tailwind:
+#    Install `vscode-css-language-server` (misal: `sudo pacman -S vscode-css-languageserver`
+#    atau `npm i -g vscode-langservers-extracted`) dan `tailwindcss-language-server`.
+#
+# 2. Untuk color highlight di SEMUA file (seperti nvim-colorizer / mini.hipatterns di LazyVim):
+#    Install `uwu_colors` (https://github.com/q60/uwu_colors):
+#      cargo install --git https://github.com/q60/uwu_colors
+#    Lalu hapus tanda `#` di bawah ini agar aktif untuk bahasa yang diinginkan.
+
+# [language-server.uwu-colors]
+# command = "uwu_colors"
+
+# [[language]]
+# name = "css"
+# language-servers = ["vscode-css-language-server", "tailwindcss-ls", "uwu-colors"]
+
+# [[language]]
+# name = "html"
+# language-servers = ["vscode-html-language-server", "tailwindcss-ls", "uwu-colors"]
+
+# [[language]]
+# name = "javascript"
+# language-servers = ["typescript-language-server", "uwu-colors"]
+
+# [[language]]
+# name = "typescript"
+# language-servers = ["typescript-language-server", "uwu-colors"]
+
+# [[language]]
+# name = "tsx"
+# language-servers = ["typescript-language-server", "tailwindcss-ls", "uwu-colors"]
+
+# [[language]]
+# name = "toml"
+# language-servers = ["taplo", "uwu-colors"]
+
+# [[language]]
+# name = "lua"
+# language-servers = ["lua-language-server", "uwu-colors"]

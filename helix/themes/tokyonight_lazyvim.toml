@@ -1,0 +1,36 @@
+# Tokyo Night theme customized for a clean LazyVim look
+# Ganti `inherits` ke "tokyonight_moon" atau "tokyonight_storm" jika ingin varian lain
+inherits = "tokyonight"
+
+# Background transparan (mengikuti tingkat transparansi terminal)
+# Hapus atau beri tanda `#` pada baris di bawah ini jika ingin background solid Tokyo Night
+"ui.background" = {}
+
+# Clean cursorline & active line number (gaya LazyVim)
+"ui.cursorline.primary" = { bg = "bg-focus" }
+"ui.linenr" = { fg = "fg-gutter" }
+"ui.linenr.selected" = { fg = "orange", modifiers = ["bold"] }
+
+# Subtle indent guides (seperti snacks.indent / indent-blankline di LazyVim)
+"ui.virtual.indent-guide" = { fg = "fg-gutter" }
+"ui.virtual.inlay-hint" = { fg = "comment", modifiers = ["italic"] }
+"ui.virtual.whitespace" = { fg = "fg-gutter" }
+
+# Clean bufferline (seperti bufferline.nvim di LazyVim)
+"ui.bufferline" = { fg = "comment", bg = "bg-menu" }
+"ui.bufferline.active" = { fg = "fg", bg = "bg", modifiers = ["bold"] }
+"ui.bufferline.background" = { bg = "bg-menu" }
+
+# Clean statusline (seperti lualine.nvim di LazyVim)
+"ui.statusline" = { fg = "fg-dark", bg = "bg-menu" }
+"ui.statusline.inactive" = { fg = "fg-gutter", bg = "bg-menu" }
+"ui.statusline.normal" = { fg = "bg-menu", bg = "blue", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "bg-menu", bg = "light-green", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "bg-menu", bg = "magenta", modifiers = ["bold"] }
+
+# Clean floating popups & borders (seperti noice.nvim / which-key / telescope)
+"ui.popup" = { fg = "border-highlight", bg = "bg-menu" }
+"ui.help" = { fg = "fg", bg = "bg-menu" }
+"ui.menu" = { fg = "fg", bg = "bg-menu" }
+"ui.menu.selected" = { fg = "fg", bg = "bg-focus", modifiers = ["bold"] }
+"ui.window" = { fg = "fg-gutter" }
